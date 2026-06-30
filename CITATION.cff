@@ -9,8 +9,8 @@ authors:
 version: "1.0.0"
 date-released: "2026-06-21"
 license: "MIT"
-repository-code: "https://github.com/USERNAME/REPOSITORY"
-doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/JinRuii/seasonal-soil-moisture-runoff-emulator"
+doi: "10.5281/zenodo.20788083"
 keywords:
   - soil moisture
   - runoff
@@ -18,4 +18,6 @@ keywords:
   - hydrology
   - CHESS
   - UKCP18
-
+  - G2G
+  - EURO-CORDEX
+  - CDS

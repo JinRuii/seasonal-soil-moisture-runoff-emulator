@@ -6,7 +6,6 @@ The emulator workflow predicts seasonal 1 km soil moisture and runoff-related va
 2. Multiple emulator model families were trained and compared using historical CHESS-land hydrological targets.
 3. The final process-informed hybrid model was selected because it provided a stronger balance between predictive performance, hydrological consistency and plausible future climate response.
 4. Future projections were generated for RCP2.6, RCP4.5 and RCP8.5 for 2020-2079.
-5. External validation was performed using G2G soil moisture and river-flow products driven by UKCP18 Regional RCM RCP8.5.
+5. Three validation and plausibility checks were performed: scenario consistency across RCPs, G2G validation for RCP8.5, and CDS/EURO-CORDEX hydrology consistency checks across RCP2.6, RCP4.5 and RCP8.5.
 
-The validation supports the projected decline in soil moisture under RCP8.5. Runoff validation is more uncertain because G2G river flow and local grid-cell total runoff are related but not identical variables.
-
+The validation supports the broad scenario ordering of the emulator outputs, especially stronger high-emission soil-moisture drying and runoff response under RCP8.5. Runoff validation is interpreted carefully because local grid-cell total runoff, G2G river flow and CDS river discharge are related but not identical variables.

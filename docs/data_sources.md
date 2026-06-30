@@ -29,6 +29,12 @@ This project uses processed derivatives of several UK hydroclimate and environme
 
 - UKCEH/EIDC G2G soil moisture driven by UKCP18 Regional RCM.
 - UKCEH/EIDC G2G river flow driven by UKCP18 Regional RCM.
+- Copernicus CDS hydrology-related climate impact indicators derived from bias-adjusted EURO-CORDEX projections.
 
-G2G river flow is not identical to grid-cell total runoff and should be interpreted as process-level hydrological validation.
+G2G river flow and CDS river discharge are not identical to grid-cell total runoff and should be interpreted as process-level hydrological consistency evidence.
 
+## Processed Output Archive
+
+Processed emulator outputs, validation products, figures and metadata are archived on Zenodo:
+
+https://doi.org/10.5281/zenodo.20788083
